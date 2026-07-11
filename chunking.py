@@ -34,3 +34,14 @@ for i, chunk in enumerate(chunks[:3]):
 
     print("\nPreview:\n")
     print(chunk.page_content[:300])
+
+try:
+    print("Before first print")
+    print(chunks[0].page_content[-250:])
+
+    print("Before second print")
+    print(chunks[1].page_content[:250])
+
+    print("Done")
+except Exception as e:
+    print(e)
