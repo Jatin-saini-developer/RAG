@@ -156,3 +156,5 @@ cython_debug/
 
 # Application specific data
 data/
+
+qdrant_db/
